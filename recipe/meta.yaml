@@ -1,5 +1,5 @@
 {% set name = "arize-phoenix-client" %}
-{% set version = "5.0.0" %}
+{% set version = "5.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/arize_phoenix_client-{{ version }}.tar.gz
-  sha256: 0ea3b4781e6344ad613bbefa9e173a1df4a6eaaff9457fbaf1ce0fbd248ada6d
+  sha256: f3e2b0d327e6a3f916a28b8017bedca57006de7fd41c0b7b488f76d12ca5308b
 
 build:
   noarch: python
